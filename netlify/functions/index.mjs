@@ -15,7 +15,7 @@
 // Visible domains — the ONLY visibility gate. These are the bot's live
 // visible domains (read from the bot DB 2026-11-19). Hidden domains must
 // never appear here; a future unhide = update this list + redeploy.
-const VISIBLE_DOMAINS = ["gmail10p.com","oegmail.com","oemails.com","oletters.com","rommiui.com","suiemail.com","tempmail.edu.pl","voewo.com","yanemail.com"];
+const VISIBLE_DOMAINS = ["gmail10p.com","mail1time.com","oegmail.com","oemails.com","oletters.com","rommiui.com","suiemail.com","tempmail.edu.pl","voewo.com","yanemail.com"];
 
 // ---------------------------------------------------------------------------
 // Providers (mail.js). No auth needed for any mail provider.
@@ -29,12 +29,13 @@ const MS_BASES = [
 const ENATOR_BASE = 'https://www.emailnator.com/api';
 
 const TM_DOMAINS = [
-  'yzcalo.com', 'lnovic.com', 'ruutukf.com', 'gmeenramy.com',
+  'bwmyga.com', 'lnovic.com', 'ruutukf.com', 'gmeenramy.com',
   'olipii.com', 'ooynib.com', 'tanpony.com'
 ];
 const HD_DOMAINS = [
   'voewo.com', 'yanemail.com', 'gmail10p.com', 'oletters.com',
-  'oemails.com', 'oegmail.com', 'suiemail.com', 'rommiui.com', 'tempmail.edu.pl'
+  'oemails.com', 'oegmail.com', 'suiemail.com', 'rommiui.com', 'tempmail.edu.pl',
+  'mail1time.com'
 ];
 
 const USMAIL_TIMEOUT_MS = 4000;
